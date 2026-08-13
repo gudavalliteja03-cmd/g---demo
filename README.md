@@ -1,4 +1,4 @@
 # g---demo
 This is my second Git repository.
 <br>
-Author - Teja gudavalli
+Author - Teja (Gnit college)
